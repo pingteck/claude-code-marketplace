@@ -1,0 +1,11 @@
+{
+  "name": "pingteck",
+  "owner": { "name": "pingteck" },
+  "plugins": [
+    {
+      "name": "touchstone",
+      "source": { "source": "github", "repo": "pingteck/touchstone" },
+      "description": "red-team + decision-panel + report-skill-gap — review/reasoning skills that verify, don't assert."
+    }
+  ]
+}

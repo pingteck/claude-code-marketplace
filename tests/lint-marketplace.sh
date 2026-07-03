@@ -17,7 +17,8 @@ assert len(plugins) == 1, f"expected exactly 1 plugin, got {len(plugins)}"
 pl = plugins[0]
 assert pl.get("name") == "touchstone", f"plugin entry name must be 'touchstone', got {pl.get('name')!r}"
 src = pl.get("source")
-assert src == {"source": "github", "repo": "pingteck/touchstone"}, f"unexpected source: {src!r}"
+# HTTPS url source (not github/SSH) so a public-repo clone is anonymous → zero-auth (F13).
+assert src == {"source": "url", "url": "https://github.com/pingteck/touchstone.git"}, f"unexpected source: {src!r}"
 PY
 
-echo "OK: marketplace.json valid; name=pingteck; lists touchstone@github:pingteck/touchstone"
+echo "OK: marketplace.json valid; name=pingteck; lists touchstone via HTTPS url source"

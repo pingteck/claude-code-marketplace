@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "touchstone",
-      "source": { "source": "github", "repo": "pingteck/touchstone" },
+      "source": { "source": "url", "url": "https://github.com/pingteck/touchstone.git" },
       "description": "red-team + decision-panel + report-skill-gap — review/reasoning skills that verify, don't assert."
     }
   ]

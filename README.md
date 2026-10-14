@@ -17,3 +17,4 @@ Update anytime with `/plugin marketplace update pingteck` + `/reload-plugins`.
 | Plugin | What it is |
 |---|---|
 | **[`touchstone`](https://github.com/pingteck/touchstone)** | `red-team` + `decision-panel` + `report-skill-gap` — review/reasoning skills that verify, don't assert. |
+| **[`wayfinding`](https://github.com/pingteck/wayfinding)** | `bootstrap` + `onboard` + `audit` — stand up and maintain a navigation index for a workspace: multi-repo, monorepo, or mixed. |

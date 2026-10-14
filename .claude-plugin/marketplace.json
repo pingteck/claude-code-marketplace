@@ -1,11 +1,24 @@
 {
   "name": "pingteck",
-  "owner": { "name": "pingteck" },
+  "owner": {
+    "name": "pingteck"
+  },
   "plugins": [
     {
       "name": "touchstone",
-      "source": { "source": "url", "url": "https://github.com/pingteck/touchstone.git" },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pingteck/touchstone.git"
+      },
       "description": "red-team + decision-panel + report-skill-gap — review/reasoning skills that verify, don't assert."
+    },
+    {
+      "name": "wayfinding",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/pingteck/wayfinding.git"
+      },
+      "description": "Stand up and maintain a navigation index for a workspace — multi-repo, monorepo, or mixed (bootstrap / onboard / audit)."
     }
   ]
 }
